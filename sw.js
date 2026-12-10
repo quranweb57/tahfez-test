@@ -1,6 +1,6 @@
 /* يخدّم التطبيق من الذاكرة عند انقطاع الشبكة بعد أول زيارة.
    ملفات التطبيق تحمل بصمة في اسمها، فالتخزين المؤقت الآمن لها؛ وصفحة البداية تُجلب من الشبكة أولًا. */
-const CACHE = 'tahfez-2026-12-09';
+const CACHE = 'manhaj-2026-12-10';
 const CORE = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png'];
 
 self.addEventListener('install', (event) => {
