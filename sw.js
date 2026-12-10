@@ -50,3 +50,38 @@ self.addEventListener('fetch', (event) => {
         return response;
     })());
 });
+
+// إشعارات الهاتف: تصل والتطبيق مغلق. العنوان والنص يأتيان من الخادم جاهزين،
+// والوسم (tag) واحد لكل صلاة ونوعها فلا يظهر الإشعار مرتين.
+self.addEventListener('push', (event) => {
+    let data = { title: 'منهاج – حياة المسلم', body: '', tag: 'manhaj', url: './' };
+    try {
+        if (event.data) data = { ...data, ...event.data.json() };
+    } catch (e) {
+        /* نص عادي أو لا شيء */
+    }
+    event.waitUntil(self.registration.showNotification(data.title, {
+        body: data.body,
+        tag: data.tag,
+        icon: './icon-192.png',
+        badge: './icon-192.png',
+        dir: 'rtl',
+        lang: 'ar',
+        data: { url: data.url || './' },
+    }));
+});
+
+self.addEventListener('notificationclick', (event) => {
+    event.notification.close();
+    const url = (event.notification.data && event.notification.data.url) || './';
+    event.waitUntil((async () => {
+        const all = await self.clients.matchAll({ type: 'window', includeUncontrolled: true });
+        for (const c of all) {
+            if (c.url.includes(self.registration.scope)) {
+                await c.focus();
+                return;
+            }
+        }
+        await self.clients.openWindow(url);
+    })());
+});
