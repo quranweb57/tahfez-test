@@ -5,18 +5,34 @@
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="theme-color" content="#12402f" />
     <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="icon" type="image/png" sizes="32x32" href="./favicon-32.png" />
     <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
     <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="preload" as="image" href="./splash.jpg" fetchpriority="high" />
+    <style>
+      /* شاشة الافتتاح: تُرسم من هذا الملف قبل تحميل التطبيق، وتنصرف حين يجهز التطبيق. */
+      #dn-splash {
+        position: fixed; inset: 0; z-index: 9999; background: #0e3327;
+        display: flex; align-items: center; justify-content: center;
+        transition: opacity .38s ease; opacity: 1;
+      }
+      #dn-splash img { display: block; width: 100%; height: 100%; object-fit: cover; }
+      #dn-splash.is-out { opacity: 0; pointer-events: none; }
+      @media (prefers-reduced-motion: reduce) { #dn-splash { transition: none; } }
+    </style>
     <meta name="description" content="مصحف للقراءة والتشغيل، مسار تحفيظ لكل السور، اختبارات، ودروس من قنوات المشايخ الرسمية." />
     <meta name="mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-status-bar-style" content="default" />
     <meta name="apple-mobile-web-app-title" content="منهاج – حياة المسلم" />
     <title>منهاج – حياة المسلم</title>
-    <script type="module" crossorigin src="./assets/index-DUgBSN6r.js"></script>
+    <script type="module" crossorigin src="./assets/index-Cw7F7M2R.js"></script>
     <link rel="stylesheet" crossorigin href="./assets/index-Ce7ju7Kh.css">
   </head>
   <body>
+    <div id="dn-splash" aria-hidden="true">
+      <img src="./splash.jpg" srcset="./splash-720.jpg 720w, ./splash.jpg 1080w" sizes="100vw" alt="" decoding="async" />
+    </div>
     <div id="root"></div>
   </body>
 </html>

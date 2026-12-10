@@ -1,7 +1,7 @@
 /* يخدّم التطبيق من الذاكرة عند انقطاع الشبكة بعد أول زيارة.
    ملفات التطبيق تحمل بصمة في اسمها، فالتخزين المؤقت الآمن لها؛ وصفحة البداية تُجلب من الشبكة أولًا. */
-const CACHE = 'manhaj-2026-12-10-r2';
-const CORE = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png'];
+const CACHE = 'manhaj-2026-12-10-r3';
+const CORE = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-maskable-512.png', './apple-touch-icon.png', './splash.jpg'];
 
 self.addEventListener('install', (event) => {
     self.skipWaiting();
