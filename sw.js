@@ -1,7 +1,7 @@
 /* يخدّم التطبيق من الذاكرة عند انقطاع الشبكة بعد أول زيارة.
    ملفات التطبيق تحمل بصمة في اسمها، فالتخزين المؤقت الآمن لها؛ وصفحة البداية تُجلب من الشبكة أولًا. */
-const CACHE = 'manhaj-2026-12-10-r3';
-const CORE = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-maskable-512.png', './apple-touch-icon.png', './splash.jpg'];
+const CACHE = 'manhaj-pro-991128440d556965';
+const CORE = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-maskable-512.png', './apple-touch-icon.png', './splash.jpg', './favicon.svg', './assets/index-99112844.js', './assets/index-C5MwgRRE.css', './assets/enhance-0d556965.css', './assets/enhance-0d556965.js', './assets/amiriquran-400-wRcqfVJx.woff2', './assets/plexarabic-400-CyU-ddYS.woff2', './assets/plexarabic-500-C4MQITzh.woff2', './assets/plexarabic-600-0pRdybE_.woff2', './privacy.html'];
 
 self.addEventListener('install', (event) => {
     self.skipWaiting();

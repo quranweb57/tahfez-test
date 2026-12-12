@@ -29,5 +29,97 @@
       "type": "image/png",
       "purpose": "maskable"
     }
+  ],
+  "id": "./",
+  "categories": [
+    "education",
+    "books",
+    "lifestyle"
+  ],
+  "prefer_related_applications": false,
+  "launch_handler": {
+    "client_mode": "navigate-existing"
+  },
+  "display_override": [
+    "standalone"
+  ],
+  "shortcuts": [
+    {
+      "name": "المصحف",
+      "short_name": "المصحف",
+      "url": "./#/quran",
+      "icons": [
+        {
+          "src": "./icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "التحفيظ",
+      "short_name": "التحفيظ",
+      "url": "./#/hifz",
+      "icons": [
+        {
+          "src": "./icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "الأذكار",
+      "short_name": "الأذكار",
+      "url": "./#/adhkar",
+      "icons": [
+        {
+          "src": "./icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "./store/1-quran.png",
+      "sizes": "1080x1920",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "المصحف كاملًا"
+    },
+    {
+      "src": "./store/2-hifz.png",
+      "sizes": "1080x1920",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "مسار تحفيظ لكل السور"
+    },
+    {
+      "src": "./store/3-home.png",
+      "sizes": "1080x1920",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "يومك في مكان واحد"
+    },
+    {
+      "src": "./store/4-lessons.png",
+      "sizes": "1080x1920",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "دروس من قنوات المشايخ"
+    },
+    {
+      "src": "./store/5-adhkar.png",
+      "sizes": "1080x1920",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "أذكار الصباح والمساء"
+    },
+    {
+      "src": "./store/6-dark.png",
+      "sizes": "1080x1920",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "وضع ليلي مريح"
+    }
   ]
 }
