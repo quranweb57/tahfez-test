@@ -1,0 +1,74 @@
+/* منهاج — طبقة التحسينات البصرية (تُحمَّل بعد ملف الأنماط الأصلي) */
+:root{--mx-ic-search:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%221.8%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Ccircle%20cx%3D%2211%22%20cy%3D%2211%22%20r%3D%226.5%22/%3E%3Cpath%20d%3D%22m20%2020-4.2-4.2%22/%3E%3C/svg%3E");--mx-ic-moon:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%221.8%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M20%2014.6A8%208%200%200%201%209.4%204a7.6%207.6%200%201%200%2010.6%2010.6z%22/%3E%3C/svg%3E");--mx-ic-sun:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%221.8%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Ccircle%20cx%3D%2212%22%20cy%3D%2212%22%20r%3D%224%22/%3E%3Cpath%20d%3D%22M12%202.5v2M12%2019.5v2M2.5%2012h2M19.5%2012h2M5.3%205.3l1.4%201.4M17.3%2017.3l1.4%201.4M5.3%2018.7l1.4-1.4M17.3%206.7l1.4-1.4%22/%3E%3C/svg%3E");--mx-ic-quiz:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%221.8%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Crect%20x%3D%225%22%20y%3D%224%22%20width%3D%2214%22%20height%3D%2217%22%20rx%3D%223%22/%3E%3Cpath%20d%3D%22M9%204.5V3h6v1.5%22/%3E%3Cpath%20d%3D%22m9%2012.5%202%202%204-4.5%22/%3E%3C/svg%3E");--mx-ic-adhkar:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%221.8%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M16.5%204.5a7.5%207.5%200%201%200%203%2010.5%206%206%200%201%201-3-10.5z%22/%3E%3Cpath%20d%3D%22m18.5%203%20.6%201.4%201.4.6-1.4.6-.6%201.4-.6-1.4-1.4-.6%201.4-.6z%22/%3E%3C/svg%3E");--mx-ic-sheikhs:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%221.8%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Ccircle%20cx%3D%2212%22%20cy%3D%228%22%20r%3D%223.6%22/%3E%3Cpath%20d%3D%22M5%2020c.8-3.6%203.6-5.6%207-5.6s6.2%202%207%205.6%22/%3E%3C/svg%3E");--mx-ic-account:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%221.8%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Ccircle%20cx%3D%2212%22%20cy%3D%2212%22%20r%3D%229%22/%3E%3Ccircle%20cx%3D%2212%22%20cy%3D%2210%22%20r%3D%223%22/%3E%3Cpath%20d%3D%22M6.6%2018.2c1.2-2%203.1-3%205.4-3s4.2%201%205.4%203%22/%3E%3C/svg%3E");--mx-ic-settings:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%221.8%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M4%207h10M18%207h2M4%2017h4M12%2017h8%22/%3E%3Ccircle%20cx%3D%2216%22%20cy%3D%227%22%20r%3D%222%22/%3E%3Ccircle%20cx%3D%2210%22%20cy%3D%2217%22%20r%3D%222%22/%3E%3C/svg%3E");--mx-ic-credits:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%221.8%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Ccircle%20cx%3D%2212%22%20cy%3D%2212%22%20r%3D%229%22/%3E%3Cpath%20d%3D%22M12%2011v5.5%22/%3E%3Cpath%20d%3D%22M12%207.6v.1%22/%3E%3C/svg%3E");--mx-ic-topic:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%221.8%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M7%203.5h10a1%201%200%200%201%201%201V21l-6-3.8L6%2021V4.5a1%201%200%200%201%201-1z%22/%3E%3C/svg%3E");--mx-ic-quran:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%221.8%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%206c-2-1.3-4.5-1.7-7-1.2v13c2.5-.5%205-.1%207%201.2%202-1.3%204.5-1.7%207-1.2v-13c-2.5-.5-5-.1-7%201.2z%22/%3E%3Cpath%20d%3D%22M12%206v13%22/%3E%3C/svg%3E")}
+
+html{-webkit-text-size-adjust:100%}
+body{-webkit-tap-highlight-color:transparent;overscroll-behavior-y:none}
+.dn-app{font-feature-settings:"kern" 1}
+.dn-app a,.dn-app button{-webkit-tap-highlight-color:transparent}
+.dn-app :focus-visible{outline:2px solid var(--dn-gold);outline-offset:2px;border-radius:12px}
+
+/* ── الهيدر: شعار حقيقي، وأيقونات بدل الكلام ── */
+.dn-top{padding:2px 2px 10px;gap:8px}
+.dn-brand{margin-inline-end:auto}
+.dn-mark{font-size:0;padding:0;background:var(--dn-green) url("../favicon.svg") center/100% no-repeat;box-shadow:0 4px 12px rgba(18,64,47,.18)}
+.dn-brand-name{font-size:17px;font-weight:600}
+.dn-theme{position:relative;width:42px;height:42px;min-width:42px;padding:0;font-size:0;color:var(--dn-ink-2);border-radius:14px;display:inline-flex;align-items:center;justify-content:center;transition:background-color .15s,color .15s}
+.dn-theme::before{content:"";width:20px;height:20px;background:currentColor;-webkit-mask:var(--mx-ic-moon) center/contain no-repeat;mask:var(--mx-ic-moon) center/contain no-repeat}
+.dn-searchlink.dn-theme::before{-webkit-mask-image:var(--mx-ic-search);mask-image:var(--mx-ic-search)}
+.dn-app.is-dark .dn-theme:not(.dn-searchlink)::before{-webkit-mask-image:var(--mx-ic-sun);mask-image:var(--mx-ic-sun)}
+.dn-searchlink{margin-inline-end:0}
+.dn-theme:active{background:var(--dn-green-soft);color:var(--dn-green-2)}
+
+/* ── شريط التنقل: في أسفل الشاشة كتطبيقات الهاتف، ثابت أثناء التمرير ── */
+.dn-app .dn-bottom{position:fixed;inset-inline:12px;bottom:calc(10px + env(safe-area-inset-bottom));top:auto;z-index:50;
+  max-width:540px;margin:0 auto;padding:5px;gap:2px;border:1px solid var(--dn-line);border-radius:24px;
+  background:color-mix(in srgb,var(--dn-card) 86%,transparent);
+  -webkit-backdrop-filter:blur(16px) saturate(1.5);backdrop-filter:blur(16px) saturate(1.5);
+  box-shadow:0 12px 32px rgba(20,33,28,.14),0 1px 0 rgba(255,255,255,.5) inset;user-select:none;-webkit-user-select:none}
+.dn-app.is-dark .dn-bottom{box-shadow:0 12px 32px rgba(0,0,0,.45)}
+.dn-app .dn-tab{min-height:54px;border-radius:19px;font-size:11px;gap:3px;transition:background-color .18s,color .18s}
+.dn-app .dn-tab svg{width:23px;height:23px}
+.dn-app .dn-tab.is-active svg{stroke-width:2.1}
+.dn-app .dn-tab:active{transform:scale(.96)}
+.dn-app{padding-bottom:calc(104px + env(safe-area-inset-bottom))!important}
+.dn-stepper{bottom:calc(84px + env(safe-area-inset-bottom))}
+
+/* ── لمسة على البطاقات: ظل خفيف واستجابة عند الضغط ── */
+.dn-quick a,.dn-more a,.dn-month-cell,.dn-sec-tile,.dn-suggest-card,.dn-card{transition:transform .12s ease,border-color .15s,box-shadow .15s}
+.dn-quick a:active,.dn-more a:active,.dn-month-cell:active,.dn-sec-tile:active,.dn-suggest-card:active{transform:scale(.98)}
+.dn-quick a,.dn-more a,.dn-sec-tile,.dn-month-cell{box-shadow:0 1px 2px rgba(20,33,28,.03)}
+.dn-suggest-title{font-size:13.5px;line-height:1.65}
+.dn-suggest-reason{color:var(--dn-gold)!important;font-weight:500}
+
+/* ── الرئيسية: أقل تكرارًا وأقل كلامًا ── */
+.dn-month-note{display:none}
+.mx-hub a[href="#/quran"],.mx-hub a[href="#/hifz"],.mx-hub a[href="#/lessons"],.mx-hub a[href="#/more"],.mx-hub a[href="#/search"]{display:none!important}
+.dn-month.mx-empty .dn-month-grid{opacity:.55}
+.dn-month.mx-empty::after{content:"ابدأ بقراءة صفحة أو حفظ آية، وسيظهر تقدمك هنا.";display:block;margin-top:10px;font-size:12.5px;color:var(--dn-ink-3);text-align:center}
+
+/* ── أيقونات للأقسام (الرئيسية وصفحة المزيد) ── */
+.dn-quick a,.dn-more a{position:relative}
+.dn-quick a[href^="#/"]::before,.dn-more a::before{content:"";display:block;width:40px;height:40px;border-radius:13px;background:var(--dn-green-soft);margin-bottom:4px;flex:none}
+.dn-quick a[href^="#/"]::after,.dn-more a::after{content:"";position:absolute;top:26px;inset-inline-start:26px;width:20px;height:20px;background:var(--dn-green-2);-webkit-mask:var(--mx-ic,var(--mx-ic-topic)) center/contain no-repeat;mask:var(--mx-ic,var(--mx-ic-topic)) center/contain no-repeat}
+a[href="#/quiz"]{--mx-ic:var(--mx-ic-quiz)}
+a[href="#/adhkar"]{--mx-ic:var(--mx-ic-adhkar)}
+a[href="#/lessons/sheikhs"]{--mx-ic:var(--mx-ic-sheikhs)}
+a[href="#/account"]{--mx-ic:var(--mx-ic-account)}
+a[href="#/settings"]{--mx-ic:var(--mx-ic-settings)}
+a[href="#/credits"]{--mx-ic:var(--mx-ic-credits)}
+a[href="#/search"]{--mx-ic:var(--mx-ic-search)}
+a[href="#/quran"]{--mx-ic:var(--mx-ic-quran)}
+.dn-app.is-dark .dn-quick a::after,.dn-app.is-dark .dn-more a::after{background:#7fc9a6}
+
+/* صفحة «المزيد»: شبكة من عمودين بدل قائمة طويلة */
+.dn-more{display:grid!important;grid-template-columns:1fr 1fr;gap:10px}
+.dn-more a{display:flex;flex-direction:column;gap:5px;padding:16px!important;margin:0!important;min-height:0!important;border-radius:18px}
+.dn-more .dn-quick-sub{font-size:12px;line-height:1.6}
+
+@media (min-width:768px){.dn-app .dn-bottom{inset-inline:0}}
+@media (prefers-reduced-motion:reduce){.dn-app *{transition:none!important}}
+
+/* الوضع الليلي يغطي الشاشة كلها، بلا أطراف فاتحة */
+@media (max-width:767px){.dn-app{border-radius:0}}
+body:has(.dn-app.is-dark),.dn-filecard:has(.dn-app.is-dark){background:#0f1613}
+@media (hover:none){.dn-quick a:hover,.dn-more a:hover,.dn-sec-tile:hover{border-color:var(--dn-line)}}
