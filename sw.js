@@ -1,6 +1,6 @@
 /* يخدّم التطبيق من الذاكرة عند انقطاع الشبكة بعد أول زيارة.
    ملفات التطبيق تحمل بصمة في اسمها، فالتخزين المؤقت الآمن لها؛ وصفحة البداية تُجلب من الشبكة أولًا. */
-const CACHE = 'manhaj-2026-12-15-r2';
+const CACHE = 'manhaj-2026-12-18-r3';
 /* ملفات ثابتة الاسم فقط. ملفات assets تحمل بصمة في اسمها وتتغير مع كل بناء،
    فوضعها هنا كان يُفشل التخزين كله ويترك التطبيق بلا عمل دون شبكة. */
 const CORE = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-maskable-512.png', './apple-touch-icon.png', './splash.jpg', './favicon.svg', './privacy.html'];
@@ -31,7 +31,9 @@ self.addEventListener('fetch', (event) => {
     if (isPage(request, url)) {
         event.respondWith((async () => {
             try {
-                const fresh = await fetch(request);
+                /* no-store: صفحة البداية لا تُؤخذ من كاش HTTP، وإلا ظل الجهاز على index قديم
+                   يشير إلى حزمة رُفعت وحُذفت، فتظهر صفحة بيضاء لا تُصلَح بإعادة الفتح. */
+                const fresh = await fetch(request, { cache: 'no-store' });
                 const cache = await caches.open(CACHE);
                 cache.put(request, fresh.clone());
                 return fresh;
