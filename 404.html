@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>منهاج – طريقك إلى الجنة</title>
+<script>
+/* GitHub Pages بيرجع 404 لأي مسار من غير #. نحوّله لمسار التطبيق الحقيقي (hash routing). */
+(function () {
+    var base = '/tahfez-test/';
+    var p = location.pathname || '/';
+    var rel = p.indexOf(base) === 0 ? p.slice(base.length) : p.replace(/^\/+/, '');
+    rel = rel.replace(/^\/+/, '');
+    location.replace(base + '#' + '/' + rel + (location.search || '') + (location.hash || ''));
+})();
+</script>
+</head>
+<body></body>
+</html>
