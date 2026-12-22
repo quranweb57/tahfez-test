@@ -1,0 +1,27 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>نور الإسلام - التحفيظ</title>
+<style>body{font-family:system-ui,Arial;background:#f4f7f2;color:#10251a;margin:0;padding:14px}h1{font-size:24px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.card{background:#fff;border:2px solid #cfe3d4;border-radius:18px;padding:22px 10px;text-align:center;font-size:20px;font-weight:700;cursor:pointer}.card small{display:block;color:#16704a;margin-top:6px;font-size:14px}button{background:#0b6b43;color:#fff;border:0;border-radius:14px;padding:13px 18px;font-size:17px;font-weight:700;cursor:pointer}.lesson{background:#fff;border:1.5px solid #cfe3d4;border-radius:14px;padding:16px;margin:10px 0;font-size:18px;cursor:pointer}.lesson.on{background:#0b6b43;color:#fff}input{width:100%;box-sizing:border-box;padding:14px;border-radius:14px;border:1.5px solid #9fc3aa;font-size:17px;margin:12px 0}iframe{width:100%;aspect-ratio:16/9;border:0;border-radius:16px;background:#000}.row{display:flex;gap:10px;margin:10px 0}.row button{flex:1}.hide{display:none}</style></head><body>
+<h1>🌙 نور الإسلام - التحفيظ</h1><div id="app"></div>
+<script>
+const S=[
+{n:'الشيخ سمير مصطفى',t:{'دروس':['UUch6Y4YgssEzMa4Q5zw4xjw',100],'علم':['UUch6Y4YgssEzMa4Q5zw4xjw',100],'قصص':['UUch6Y4YgssEzMa4Q5zw4xjw',100],'سير':['UUch6Y4YgssEzMa4Q5zw4xjw',100],'فقه':['UUch6Y4YgssEzMa4Q5zw4xjw',100],'أذكار':['UUch6Y4YgssEzMa4Q5zw4xjw',100]}},
+{n:'الشيخ علاء حامد',t:{'دروس':['PLrCPzRcAO1CMXGIiaKUlDGucc3MdhsGCR',30],'علم':['PLlciBs22ptiRJQauQ_5dLqkdM5Tc-sErE',30],'قصص':['PL1i_D1Vw3d5ND66UyzMRvBoHF7VuhzAPB',30],'سير':['PL1i_D1Vw3d5ND66UyzMRvBoHF7VuhzAPB',30],'فقه':['PLDx-TfVnfCNJj47gWJkeWwIFxwvv4lHyn',30],'أذكار':['PL1i_D1Vw3d5PXiDrn2_E2J_ZmJIxZh4Xr',30]}},
+{n:'الشيخ أبو إسحاق الحويني',t:{'دروس':['PLZbyN8Td38XhjhtEM56n2gfOIeCcH15Yt',30],'علم':['PLZbyN8Td38Xi5A5OsUWNCp-FSp5towBYG',30],'قصص':['PL98DE9412BC03FE27',30],'سير':['PL98DE9412BC03FE27',30],'فقه':['PLZbyN8Td38Xi-Ba436Q9-gwOxLsOaUsG_',30],'أذكار':['PLZbyN8Td38XhjhtEM56n2gfOIeCcH15Yt',30]}},
+{n:'الشيخ مصطفى العدوي',t:{'دروس':['PL7cjLZ8WuCQJqIUx2avVCZlW9ARRlwdVS',30],'علم':['PL7cjLZ8WuCQJqIUx2avVCZlW9ARRlwdVS',30],'قصص':['PL7cjLZ8WuCQJqIUx2avVCZlW9ARRlwdVS',30],'سير':['PL7cjLZ8WuCQJqIUx2avVCZlW9ARRlwdVS',30],'فقه':['PL7cjLZ8WuCQJqIUx2avVCZlW9ARRlwdVS',30],'أذكار':['PL7cjLZ8WuCQJqIUx2avVCZlW9ARRlwdVS',30]}}
+];
+const EXTRA={'تفسير الشعراوي':['PLX1iG9o7HXJHtq8t5lSTZyl45mvpEuXKq',60],'تحفيظ جزء عم':['PLofH5lzq31vy1uJ3Yt48RZ45HBjvtv1wh',37],'الحصري مجوّد':['PLE9XEuHR9ZWgaWj7TeHSaOxa9_g3OVAmh',37],'أطفال - قصار السور مكرر':['PLjU0ezDL0OP6DSQ7gDljQhZ0BrPSLKuSq',30],'أحداث النهاية - محمد حسان':['PL5EsnAA73Hq7hWc8RzIKTaKhdI9Ix1e7C',30]};
+const TOPICS=['دروس','علم','قصص','سير','فقه','أذكار'];
+let cur=null,idx=0,shown=30;
+const app=document.getElementById('app');
+function home(){app.innerHTML='<div class="grid">'+TOPICS.map(t=>`<div class="card" onclick="topic('${t}')">${t}<small>4 شيوخ</small></div>`).join('')+Object.keys(EXTRA).map(k=>`<div class="card" onclick="lessons('${k}','${EXTRA[k][0]}',${EXTRA[k][1]})">${k}<small>${EXTRA[k][1]} فيديو</small></div>`).join('')+'</div>'}
+function topic(t){app.innerHTML=`<button onclick="home()">→ رجوع</button><h2>${t}</h2><div class="grid">`+S.map((s,i)=>`<div class="card" onclick="lessons('${s.n} - ${t}','${s.t[t][0]}',${s.t[t][1]})">${s.n}<small>${s.t[t][1]} فيديو</small></div>`).join('')+'</div>'}
+function lessons(title,list,count){cur={title,list,count};idx=-1;shown=30;render()}
+function render(){let h=`<button onclick="home()">→ رجوع للرئيسية</button><h2>${cur.title}</h2>`;
+h+= idx<0?'<div class="lesson">اختر درساً من القائمة للتشغيل هنا 👇</div>':`<iframe src="https://www.youtube.com/embed/videoseries?list=${cur.list}&index=${idx}&rel=0&playsinline=1" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media;picture-in-picture" allowfullscreen></iframe><div class="row"><button onclick="play(${idx-1})">الدرس اللي قبله</button><button onclick="play(${idx+1})">الدرس اللي بعده</button></div>`;
+h+=`<input id="q" placeholder="ابحث برقم الدرس..." oninput="filter(this.value)"><div id="list">`;
+for(let i=0;i<Math.min(shown,cur.count);i++)h+=`<div class="lesson ${i==idx?'on':''}" data-n="${i+1}" onclick="play(${i})">▶ ${cur.title} - الدرس ${i+1}</div>`;
+h+='</div>';if(shown<cur.count)h+=`<button style="width:100%" onclick="shown+=30;render()">عرض المزيد</button>`;
+app.innerHTML=h}
+function play(i){if(i<0||i>=cur.count)return;idx=i;render();window.scrollTo(0,0)}
+function filter(v){document.querySelectorAll('.lesson[data-n]').forEach(e=>e.style.display=e.dataset.n.includes(v)?'':'none')}
+home();
+</script></body></html>
